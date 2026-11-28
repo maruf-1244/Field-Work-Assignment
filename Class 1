@@ -1,0 +1,87 @@
+<html>
+    <head>
+        <title>Assignment 1</title>
+        <link rel="icon" href="./Images/images.jpeg">
+    </head>
+    <body>
+        <p>Hello HTML</p>
+        <h1>This is Heading 1</h1>
+        <h2>This is Heading 2</h2>
+
+        <a href="https://www.linkedin.com/" target="_blank"> LinkedIn</a>
+        <br>
+        <img src="./Images/images.jpeg" alt="Photo" width="300" height="auto">
+        <hr>
+        <ol type="A">
+            <li>Maruf Billah</li>
+            <li>Muntasir Billah</li>
+            <li>Muhtaram Billah</li>
+            <li>Tanzir Rana</li>
+            <li>Turjoy Mondal</li>
+        </ol>
+        <ul type="square">
+            <li>Maruf Billah</li>
+            <li>Muntasir Billah</li>
+            <li>Muhtaram Billah</li>
+            <li>Tanzir Rana</li>
+            <li>Turjoy Mondal</li>
+        </ul>
+        <p>Water = H<sub>2</sub>O ; Carbon Di Oxaide = CO<sub>2</sub></p>
+        <p>The Speed Of Light = 3x10<sup>8</sup> ms<sup>-1</sup></p>
+        <table>
+            <head>
+                <th>Name</th>
+                <th>ID</th>
+                <th>Section</th>
+                <th>Department</th>
+            </head>
+            <tbody>
+                <tr>
+                    <td>Maruf Billah</td>
+                    <td>1244</td>
+                    <td>7B</td>
+                    <td>CSE</td>
+                </tr>
+                <tr>
+                    <td>Muntasir Billah</td>
+                    <td>250314</td>
+                    <td>1B</td>
+                    <td>ME</td>
+                </tr>
+                <tr>
+                    <td>Tanzir Rana</td>
+                    <td>1262</td>
+                    <td>7B</td>
+                    <td>CSE</td>
+                </tr>
+                <tr>
+                    <td>Turjoy Mondal</td>
+                    <td>1256</td>
+                    <td>7B</td>
+                    <td>CSE</td>
+                </tr>
+            </tbody>
+        </table>
+        <h1>Create Form</h1>
+        <form action="">
+            <input type="text" placeholder="Enter Your Name" required>
+            <input type="number" placeholder="Enter Phone Number">
+            <input type="date">
+            <input type="time">
+            <input type="password" placeholder="Password" required>
+            <input type="email" placeholder="Email" required>
+            <input type="checkbox">
+            <select >
+                <option value="">Section-7A</option>
+                <option value="">Section-7B</option>
+                <option value="">Section-7C</option>
+            </select>
+            <textarea cols="60" rows="10"></textarea>
+            <button>Submit</button>
+
+        </form>
+        <div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis dolorem laborum cumque blanditiis, itaque dolorum quos voluptate qui fugiat ut necessitatibus. Architecto ut dignissimos quidem nihil tempora aliquid dolorem repellendus.</div>
+        <header>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sequi quibusdam, quasi voluptates qui eum similique, recusandae veniam placeat cupiditate praesentium deserunt quam assumenda corrupti modi dolorum odit optio porro odio dolorem sit rerum ut molestias officia suscipit. Repellendus aspernatur quaerat hic omnis, necessitatibus non eveniet?</header>
+
+    </body>
+</html>
